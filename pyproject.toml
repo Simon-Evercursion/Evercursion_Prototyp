@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evercursion"
+version = "0.1.0"
+description = "Evercursion Prototype: Protocol-First, Zero-Interface, Co-Recursive AI System with Ring-0 Deterministic Security and Multi-Tenant Telos-Lines"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Proprietary" }
+authors = [
+    { name = "Evercursion Core Team" }
+]
+dependencies = [
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+cloud = [
+    "fastapi>=0.110.0",
+    "uvicorn>=0.29.0",
+    "neo4j>=5.20.0",
+    "google-cloud-storage>=2.16.0",
+    "google-cloud-pubsub>=2.21.0",
+    "google-api-python-client>=2.125.0",
+]
+dev = [
+    "pytest>=8.0.0",
+    "mypy>=1.9.0",
+    "ruff>=0.4.0",
+]
+
+[project.scripts]
+evercursion-wiki-sync = "evercursion.cli:main_wiki_sync"
+evercursion-gate = "evercursion.cli:main_gate"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+mypy_path = "src"

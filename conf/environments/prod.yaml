@@ -1,0 +1,27 @@
+# Google Cloud Production Environment Configuration (conf/environments/prod.yaml)
+environment: "prod"
+email_domain: "evercursion.ai"
+gateway_mailbox: "gateway@evercursion.ai"
+
+storage:
+  vault_backend: "gcs_and_local_cache"
+  gcs_bucket_env: "GCS_TENANT_VAULT_BUCKET"
+  local_vault_root: "/tmp/evercursion_prod_vaults"
+  quarantine_root: "/tmp/evercursion_prod_quarantine"
+  audit_vault_path: "/tmp/evercursion_prod_audit/evercursion_prod.audit.jsonl"
+
+neo4j:
+  uri_env: "NEO4J_URI"
+  user_env: "NEO4J_USER"
+  password_env: "NEO4J_PASSWORD"
+  database: "neo4j"
+  enable_gds: true
+
+email_transport:
+  mode: "gmail_workspace_pubsub"
+  pubsub_topic_env: "GMAIL_PUBSUB_TOPIC"
+  require_dkim_in_prod: true
+
+models:
+  default_provider: "openai"
+  allow_live_api_calls: true

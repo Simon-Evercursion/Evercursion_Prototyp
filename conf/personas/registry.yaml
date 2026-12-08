@@ -1,0 +1,102 @@
+# Confirmed Philosopher & Scientist AI Persona Configurations (conf/personas/registry.yaml)
+# Every confirmed system configuration receives a deterministic identity and email address:
+#   <PhilosopherFirstName><Version3Digits>@evercursion.ai
+# Example: Gotthard014@evercursion.ai (tenant identity is resolved in Ring 0 from the authenticated From: sender)
+
+schema_version: "1.0"
+email_domain: "evercursion.ai"
+default_persona_id: "Gotthard014"
+
+personas:
+  Gotthard014:
+    philosopher_first_name: "Gotthard"
+    philosopher_full_name: "Gotthard Guenther"
+    version_code: "014"
+    reasoning_mode: "guenther_osb"
+    engine_model_role: "answerer"
+    default_engine_model: "gpt-5.4-nano"
+    judge_model_role: "meta_judge"
+    default_judge_model: "gpt-5.4"
+    reflexion_depth: 1
+    meta_cycles: 2
+    telos_learning_strategy: "remembering"
+    pre_gate_enabled: true
+    ux_greeting_style: "warm_philosophical_friend"
+    description: >
+      Polycontextural three-perspective reflection (Objective / Subjective / Conceptual)
+      over a Sierpinski triangle steered by the 3-contexture PolyJudge (W/F, A/F, W/R)
+      and HITS-based Telos-Line memory retrieval.
+
+  Georg014:
+    philosopher_first_name: "Georg"
+    philosopher_full_name: "Georg Wilhelm Friedrich Hegel"
+    version_code: "014"
+    reasoning_mode: "hegel_dance"
+    engine_model_role: "answerer"
+    default_engine_model: "gpt-5.4-nano"
+    judge_model_role: "meta_judge"
+    default_judge_model: "gpt-5.4"
+    reflexion_depth: 1
+    meta_cycles: 2
+    telos_learning_strategy: "remembering"
+    pre_gate_enabled: true
+    ux_greeting_style: "dialectical_mentor_friend"
+    description: >
+      Structural Hegelian Being / Essence / Concept gasket reflection with the
+      Negation Dance (counter-considerations against failing axes and pairwise
+      sibling selection) backed by Neo4j Telos-Lines.
+
+  Heinz014:
+    philosopher_first_name: "Heinz"
+    philosopher_full_name: "Heinz von Foerster"
+    version_code: "014"
+    reasoning_mode: "poly_router_adaptive"
+    engine_model_role: "answerer"
+    default_engine_model: "qwen3.6-flash"
+    judge_model_role: "meta_judge"
+    default_judge_model: "gpt-5.4"
+    reflexion_depth: 1
+    meta_cycles: 1
+    telos_learning_strategy: "association"
+    pre_gate_enabled: true
+    ux_greeting_style: "cybernetic_companion"
+    description: >
+      Second-order cybernetic PolyRouter configuration that answers locally decidable
+      requests (I_loc) on the fast path while escalating contested problems (I_inc)
+      to polycontextural reflection with associative random-walk Telos memory.
+
+  Emmy014:
+    philosopher_first_name: "Emmy"
+    philosopher_full_name: "Emmy Noether"
+    version_code: "014"
+    reasoning_mode: "hegel_dance"
+    engine_model_role: "answerer"
+    default_engine_model: "gpt-5.4"
+    judge_model_role: "meta_judge"
+    default_judge_model: "gpt-5.4"
+    reflexion_depth: 2
+    meta_cycles: 2
+    telos_learning_strategy: "remembering"
+    pre_gate_enabled: false
+    ux_greeting_style: "precise_scientific_friend"
+    description: >
+      High-depth formal and scientific invariant-checking configuration using
+      depth-2 Hegelian gaskets and strict fact-first objective verification.
+
+  Niklas014:
+    philosopher_first_name: "Niklas"
+    philosopher_full_name: "Niklas Luhmann"
+    version_code: "014"
+    reasoning_mode: "guenther_osb"
+    engine_model_role: "answerer"
+    default_engine_model: "gpt-5.4-nano"
+    judge_model_role: "meta_judge"
+    default_judge_model: "gpt-5.4"
+    reflexion_depth: 1
+    meta_cycles: 2
+    telos_learning_strategy: "association"
+    pre_gate_enabled: true
+    ux_greeting_style: "zettelkasten_archivist_friend"
+    description: >
+      Systems-theoretic communication and Zettelkasten synthesis configuration
+      optimized for newsletter ingestion, cross-thought association, and long-term Telos-Lines.

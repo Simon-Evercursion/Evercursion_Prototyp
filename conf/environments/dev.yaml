@@ -1,0 +1,27 @@
+# Local Development Environment Configuration (conf/environments/dev.yaml)
+environment: "dev"
+email_domain: "evercursion.ai"
+gateway_mailbox: "gateway@evercursion.ai"
+
+storage:
+  vault_backend: "local_filesystem"
+  local_vault_root: "var/dev_vaults"
+  quarantine_root: "var/dev_quarantine"
+  audit_vault_path: "var/dev_audit/evercursion_dev.audit.jsonl"
+
+neo4j:
+  uri_env: "NEO4J_URI"
+  user_env: "NEO4J_USER"
+  password_env: "NEO4J_PASSWORD"
+  database: "neo4j"
+  enable_gds: true
+
+email_transport:
+  mode: "mailpit_smtp"
+  smtp_host: "127.0.0.1"
+  smtp_port: 1025
+  require_dkim_in_prod: false
+
+models:
+  default_provider: "stub"
+  allow_live_api_calls: false
